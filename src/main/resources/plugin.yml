@@ -1,0 +1,14 @@
+name: test2
+version: '1.0'
+main: ru.sad.test2.Test2
+api-version: '1.21'
+authors: [ AloneSadly ]
+
+commands:
+  GodSword:
+    name: GodSword
+    aliases:
+      - gs
+    permission: op.ds
+    permission-message: Недостаточно прав
+    Usage: /GodSword
