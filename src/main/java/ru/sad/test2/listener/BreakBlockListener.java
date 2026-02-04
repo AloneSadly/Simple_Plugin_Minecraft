@@ -5,6 +5,7 @@ import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.Sound;
 import org.bukkit.block.Block;
+import org.bukkit.command.TabCompleter;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -32,6 +33,7 @@ public class BreakBlockListener implements Listener {
         if (block.getType() != Material.BLUE_SHULKER_BOX) {
             return;
         }
+
         event.setCancelled(true);
 
         // Ключ для хранения HP блока
@@ -58,6 +60,9 @@ public class BreakBlockListener implements Listener {
             player.playSound(block.getLocation(), Sound.BLOCK_IRON_HIT, 1.0f, 1.0f);
         }
     }
+
+
+
     private String getBlockKey(Location loc) {
         return loc.getWorld().getName() + "_" +
                 loc.getBlockX() + "_" +

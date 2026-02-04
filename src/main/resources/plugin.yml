@@ -12,3 +12,18 @@ commands:
     permission: op.ds
     permission-message: Недостаточно прав
     Usage: /GodSword
+  Eff:
+    name: Eff
+    aliases:
+      - Ef
+    permission: op.ds
+    permission-message: Недостаточно прав
+    Usage: /eff
+  MagickStick:
+    name: MagickStick
+    aliases:
+      - MS
+    permission: op.ds
+    permission-message: Недостаточно прав
+    Usage: /MagickStick
+
